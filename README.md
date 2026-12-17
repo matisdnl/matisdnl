@@ -13,7 +13,7 @@ regulatory text, tests them numerically and explains the results.
 ### 📈 Corporate finance
 | Project | Link | What it does | Built on |
 |---|---|---|---|
-| PROJECT-FINANCE |https://github.com/matisdnl/PROJECT-FINANCE| Project finance: modeling a solar farm | Python |
+| PROJECT-FINANCE |https://github.com/matisdnl/PROJECT-FINANCE| Project finance: modeling a solar farm | Yescombe, E. R. (2014), Gatti, S. (2018), Esty, B. C. (2004) |
 
 ### 📈 Derivatives
 | Project | Link | What it does | Built on |
